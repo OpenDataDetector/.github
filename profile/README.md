@@ -176,9 +176,9 @@ Logo assets live under [`logos/`](logos/).
 
 If you use the ODD in published work, please cite it. Suggested references:
 
-- **The Open Data Detector Tracking System** — Allaire et al., *J. Phys.: Conf. Ser.* (2023). [INSPIRE-HEP](https://inspirehep.net/literature/2628797)
+- **The Open Data Detector Tracking System** — Gessinger-Befurt, Salzburger and Niermann, *J. Phys.: Conf. Ser.* **2438** (2023) 012110. [INSPIRE-HEP](https://inspirehep.net/literature/2633509) · [doi:10.1088/1742-6596/2438/1/012110](https://doi.org/10.1088/1742-6596/2438/1/012110)
 - **A Common Tracking Software Project (ACTS)** — Ai et al. (2022). [arXiv:2106.13593](https://arxiv.org/abs/2106.13593)
-- **ColliderML: First Release of an OpenDataDetector HL-LHC Benchmark Dataset** — Murnane et al., ACAT 2025.
+- **ColliderML: The First Release of an OpenDataDetector High-Luminosity Physics Benchmark Dataset** — Elitez et al. (2025). [arXiv:2512.15230](https://arxiv.org/abs/2512.15230) · [INSPIRE-HEP](https://inspirehep.net/literature/3093591)
 
 ---
 
